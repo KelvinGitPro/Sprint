@@ -1,5 +1,7 @@
-cd directory
+cd theDirectory
 cd left
-cd right
-cd README
-cd pwd
+cd down
+cd beginning
+cd up
+cat README
+pwd
