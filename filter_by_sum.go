@@ -1,7 +1,7 @@
 package sprint
 
 func FilterBySum(arr [][]int, limit int) [][]int {
-    var result [][]int
+    result := [][]int{} // empty, not nil
 
     for _, subarray := range arr {
         sum := 0
@@ -15,3 +15,4 @@ func FilterBySum(arr [][]int, limit int) [][]int {
 
     return result
 }
+
