@@ -6,7 +6,7 @@ func RemoveElementsInRange(arr []float64, from, to int) []float64 {
         from, to = to, from
     }
 
-    // Step 2: Clamp values so they're within 0…len(arr)
+    // Step 2: Clamp indices between 0 and len(arr)
     if from < 0 {
         from = 0
     }
@@ -20,6 +20,6 @@ func RemoveElementsInRange(arr []float64, from, to int) []float64 {
         to = len(arr)
     }
 
-    // Step 3: Combine the two parts of the slice
+    // Step 3: Return combined slice
     return append(arr[:from], arr[to:]...)
 }
