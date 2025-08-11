@@ -9,7 +9,6 @@ func StrToInt(s string) int {
         return 0
     }
 
-    // Check if number is negative
     if s[0] == '-' {
         sign = -1
         start = 1
@@ -20,10 +19,18 @@ func StrToInt(s string) int {
     for i := start; i < len(s); i++ {
         ch := s[i]
         if ch < '0' || ch > '9' {
-            return 0 // invalid number → return 0
+            return 0
         }
         result = result*10 + int(ch-'0')
     }
 
     return sign * result
+}
+
+func BulkAtoi(arr []string) []int {
+    result := make([]int, len(arr))
+    for i, s := range arr {
+        result[i] = StrToInt(s)
+    }
+    return result
 }
