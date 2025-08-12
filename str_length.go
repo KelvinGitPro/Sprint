@@ -1,9 +1,11 @@
 package sprint
 
-import "unicode/utf8"
-
 func StrLength(s string) []int {
-    runeCount := utf8.RuneCountInString(s) // Number of characters
-    byteCount := len(s)                    // Number of bytes
+    runeCount := 0
+    for range s { // loops once per rune, even for multi-byte characters
+        runeCount++
+    }
+    byteCount := len(s) // counts raw bytes
     return []int{runeCount, byteCount}
 }
+
