@@ -1,6 +1,6 @@
 package sprint
 
-import "fmt"
+//import "fmt"
 
 func FactorialIterative(n int) int {
 	if n < 0 {
@@ -17,3 +17,8 @@ func FactorialIterative(n int) int {
 	return result
 }
 
+//func main() {
+//	fmt.Println(FactorialIterative(5))  // 120
+//	fmt.Println(FactorialIterative(-3)) // 0
+//	fmt.Println(FactorialIterative(13)) // 0 (overflow)
+// }
